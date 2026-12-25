@@ -16,7 +16,7 @@ class Solution(object):
         n = len(numbers)
         i =0 
         j = n-1
-        while i < n:
+        while i < j:
             if numbers[i]+numbers[j]>target:
                 j -=1
             elif numbers[i]+numbers[j]<target:
